@@ -75,7 +75,7 @@ def get_regression_analysis(df: pd.DataFrame) -> dict:
         explanation = (
             f"Linear regression predicting E4_WillingAdopt (technology adoption willingness). "
             f"R²={round(r_squared, 4)} — the model explains {round(r_squared*100, 1)}% of variance. "
-            f"The strongest predictor is '{top_predictor}' based on standardised coefficients. "
+            f"The strongest predictor is '{top_predictor}' based on standardized coefficients. "
             f"n={len(feature_df)} valid observations used."
         )
 
